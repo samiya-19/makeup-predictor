@@ -1,12 +1,83 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 💄 AI Makeup Predictor
 
-Currently, two official plugins are available:
+An AI-powered web application that predicts makeup styles from images using **React, JavaScript, and TensorFlow.js**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## Expanding the ESLint configuration
+* 🤖 AI-based makeup style prediction
+* 💄 Makeup style classification
+* 🖼️ Image-based analysis
+* ⚡ Fast and interactive React interface
+* 📱 Responsive web design
+* 🧠 TensorFlow.js model integration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+
+* React
+* JavaScript
+* TensorFlow.js
+* HTML
+* CSS
+* Vite
+
+## 📂 Project Structure
+
+```text
+makeup-predictor/
+├── public/
+│   └── makeup_model_tfjs/
+├── src/
+├── index.html
+├── package.json
+├── vite.config.js
+└── eslint.config.js
+```
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/samiya-19/makeup-predictor.git
+```
+
+### 2. Open the project
+
+```bash
+cd makeup-predictor
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Then open the local URL shown in your terminal.
+
+## 🎯 Purpose
+
+This project explores how **AI and web technologies** can be combined to create an interactive makeup prediction experience.
+
+## 🔮 Future Improvements
+
+* Improve prediction accuracy
+* Add more makeup categories
+* Add personalized product recommendations
+* Improve mobile responsiveness
+* Deploy the application online
+
+## 👩‍💻 Author
+
+**Samiya Choudhary**
+
+[LinkedIn](https://www.linkedin.com/in/samiya-choudhary-6443a3299/)
+
